@@ -34,7 +34,7 @@ html_theme_options = {
     "source_branch": "main",
     "source_directory": "docs/",
     "announcement": "PDK is frozen at 0.5.0, the final community edition (Apache-2.0). The maintained edition is "
-                    'commercial: <a href="https://github.com/fcastel2002">contact through GitHub</a>.',
+                    'commercial: <a href="https://pdk-web.luckydoe.workers.dev/">see the PDK website</a>.',
 }
 
 autodoc_default_options = {"members": True, "member-order": "bysource"}

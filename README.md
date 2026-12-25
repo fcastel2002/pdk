@@ -7,7 +7,7 @@
 
 PDK 0.5.0 is the last release of this repository, which is now frozen and archived. It remains available under the Apache License 2.0, as every earlier release does: you can use, fork and modify it under those terms. It will not receive further changes, fixes (security fixes included) or support.
 
-Development continues as a commercial edition, maintained for newer Ignition and Perspective versions, with a signed gateway module and support. If you are interested, contact me through GitHub: [@fcastel2002](https://github.com/fcastel2002).
+Development continues as a commercial edition, maintained for newer Ignition and Perspective versions, with a signed gateway module and support. See what it does and request access at **[the PDK website](https://pdk-web.luckydoe.workers.dev/)**, which also has [PDK Studio](https://pdk-web.luckydoe.workers.dev/get-started/), the Windows app, or contact me through GitHub: [@fcastel2002](https://github.com/fcastel2002).
 
 Thank you to everyone who tried PDK and shared feedback.
 
@@ -171,7 +171,7 @@ An AI review lowers the risk, it does not remove it: models can miss things. For
 This repository is archived and no longer takes issues or pull requests. You are welcome to fork it under the Apache License 2.0.
 
 ## Support and services
-The community edition is not supported. The maintained commercial edition, support, and services (screens built with PDK, Vision → Perspective migrations, assisted setup and training) are available from [Francisco Castel](https://github.com/fcastel2002): reach out through GitHub.
+The community edition is not supported. The maintained commercial edition, support, and services (screens built with PDK, Vision → Perspective migrations, assisted setup and training) are available from [Francisco Castel](https://github.com/fcastel2002): see [the PDK website](https://pdk-web.luckydoe.workers.dev/) or reach out through GitHub.
 
 ## License
 [Apache License 2.0](LICENSE). See [NOTICE](NOTICE) for attributions.
